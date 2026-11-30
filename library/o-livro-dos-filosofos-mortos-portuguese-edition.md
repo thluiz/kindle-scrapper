@@ -3,7 +3,7 @@ title: O Livro dos Filósofos Mortos (Portuguese Edition)
 author: Simon Critchley
 asin: B08MWZJ5TJ
 highlights: 93
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 # O Livro dos Filósofos Mortos (Portuguese Edition)
 *Simon Critchley*
