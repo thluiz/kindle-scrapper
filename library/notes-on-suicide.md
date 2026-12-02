@@ -3,7 +3,7 @@ title: Notes on Suicide
 author: Simon Critchley and Hume David
 asin: B08GWPWGQT
 highlights: 142
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Notes on Suicide
 *Simon Critchley and Hume David*
