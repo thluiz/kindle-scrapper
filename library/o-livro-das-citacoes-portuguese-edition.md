@@ -2,8 +2,8 @@
 title: O livro das citações (Portuguese Edition)
 author: Eduardo Giannetti
 asin: B00CZMRKDQ
-highlights: 119
-updated: 2026-12-02
+highlights: 121
+updated: 2026-12-03
 ---
 # O livro das citações (Portuguese Edition)
 *Eduardo Giannetti*
@@ -483,3 +483,11 @@ updated: 2026-12-02
 > Nem ao homem mais imparcial do mundo é permitido que se torne juiz em seu próprio caso. pascal (1662)
 > — loc. 1993
 <!-- kh loc=1993 added=2026-11-22 -->
+
+> Eles falam mal de mim? Ah, se me conhecessem como eu me conheço! epiteto (século ii d.c.)
+> — loc. 2052
+<!-- kh loc=2052 added=2026-12-03 -->
+
+> Se a todos nós fosse concedido o poder, como num passe de mágica, de ler a mente uns dos outros, suponho que o primeiro efeito seria que quase todas as amizades se desfariam. O segundo efeito, entretanto, poderia ser excelente, pois um mundo sem amigos seria sentido como intolerável, e nós teríamos de aprender a gostar uns dos outros sem a necessidade de um véu de ilusão para esconder de nós mesmos que não nos consideramos uns aos outros pessoas absolutamente perfeitas. Sabemos que nossos amigos têm suas falhas, e que apesar disso são pessoas de um modo geral aprazíveis das quais gostamos. Consideramos intolerável, no entanto, que tenham a mesma atitude conosco. Esperamos que pensem que, ao contrário do resto da humanidade, nós não temos falhas. Quando somos compelidos a reconhecer que temos falhas, tomamos esse fato óbvio com demasiada seriedade. bertrand russell (1930)
+> — loc. 2093
+<!-- kh loc=2093 added=2026-12-03 -->

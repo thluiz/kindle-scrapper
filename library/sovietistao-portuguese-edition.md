@@ -3,7 +3,7 @@ title: Sovietistão (Portuguese Edition)
 author: Erika Fatland
 asin: B08Q2DH9CY
 highlights: 8
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Sovietistão (Portuguese Edition)
 *Erika Fatland*

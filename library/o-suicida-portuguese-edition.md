@@ -3,7 +3,7 @@ title: O Suicida (Portuguese Edition)
 author: Claudio Coelho
 asin: B01JBH7JKG
 highlights: 4
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # O Suicida (Portuguese Edition)
 *Claudio Coelho*

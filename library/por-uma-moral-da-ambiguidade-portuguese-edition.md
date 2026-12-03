@@ -3,7 +3,7 @@ title: Por uma moral da ambiguidade (Portuguese Edition)
 author: Simone de Beauvoir, Marcelo Jacques de Moraes, and Carolina Parreiras
 asin: B0D4MKRFMS
 highlights: 4
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 # Por uma moral da ambiguidade (Portuguese Edition)
 *Simone de Beauvoir, Marcelo Jacques de Moraes, and Carolina Parreiras*
