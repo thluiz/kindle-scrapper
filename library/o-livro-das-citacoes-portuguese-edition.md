@@ -2,8 +2,8 @@
 title: O livro das citações (Portuguese Edition)
 author: Eduardo Giannetti
 asin: B00CZMRKDQ
-highlights: 96
-updated: 2026-12-05
+highlights: 126
+updated: 2026-12-06
 ---
 # O livro das citações (Portuguese Edition)
 *Eduardo Giannetti*
@@ -391,3 +391,123 @@ updated: 2026-12-05
 > A maioria dos artigos, e provavelmente todos eles, no próximo número do journal [acadêmico] profissional não vale uma leitura cuidadosa e dispendiosa. george stigler (1969)
 > — loc. 1485
 <!-- kh loc=1485 added=2026-11-15 -->
+
+> O destino usual das novas verdades é começar como heresias e terminar como superstições. t. h. huxley (1880)
+> — loc. 1497
+<!-- kh loc=1497 added=2026-12-06 -->
+
+> A verdade é o que é, e segue sendo verdade, ainda que se pense o revés. antonio machado (1917)
+> — loc. 1533
+<!-- kh loc=1533 added=2026-12-06 -->
+
+> Existem verdades triviais e grandes verdades. O contrário de uma verdade trivial é claramente falso. O contrário de uma grande verdade é também verdadeiro. […] Uma grande verdade é uma afirmação cujo contrário é também uma grande verdade. niels bohr (1949)
+> — loc. 1537
+<!-- kh loc=1537 added=2026-12-06 -->
+
+> Em tempo de guerra, a verdade é tão preciosa que ela precisa ser guarnecida por uma escolta de mentiras. winston churchill (1916)
+> — loc. 1542
+<!-- kh loc=1542 added=2026-12-06 -->
+
+> Nada é verdadeiro na psicanálise, exceto os exageros. theodor adorno (1951)
+> — loc. 1594
+<!-- kh loc=1594 added=2026-12-06 -->
+
+> A guerra das idéias é uma invenção grega — uma das invenções mais importantes de toda a história. De fato, a possibilidade de lutar com palavras, em vez de lutar com armas, constitui o fundamento da nossa civilização — especialmente das suas instituições legais e parlamentares. […] Basta lembrar que as guerras religiosas foram guerras de idéias, assim como todas as revoluções, para sentir como as idéias adquiriram poder desde a época dos gregos. Embora essas idéias tenham sido mais freqüentemente falsas e perniciosas do que verdadeiras e benéficas, há sempre uma certa tendência para que algumas das melhores sobrevivam, desde que encontrem apoio suficientemente poderoso e inteligente. […] O poder das idéias, em especial das idéias religiosas e morais, é pelo menos tão importante quanto o dos recursos físicos. karl popper (1956)
+> — loc. 1645
+<!-- kh loc=1645 added=2026-12-06 -->
+
+> O bom senso e o inglês trivial em que ele se expressa são um repositório de filosofias mais antigas. Uma filosofia leva tempo para tornar-se parte integrante do pensamento do homem comum, mas acaba conseguindo. t. m. knox (1968)
+> — loc. 1660
+<!-- kh loc=1660 added=2026-12-06 -->
+
+> O trabalho teórico, como a cada dia mais me convenço, realiza mais no mundo do que o trabalho prático. Quando a esfera das idéias é revolucionada, a realidade existente não resiste. hegel (1808)*
+> — loc. 1673
+<!-- kh loc=1673 added=2026-12-06 -->
+
+> Lembrem-se disso, orgulhosos homens de ação. Vocês não passam de instrumentos inconscientes dos homens de pensamento que, freqüentemente, no mais modesto silêncio, predeterminam, de modo preciso, qual a sua ação. Maximilien Robespierre nada mais era do que a mão de Jean-Jacques Rousseau, mão sangrenta que tirou do seio do tempo o corpo cuja alma Rousseau criara. O medo inquieto que amargurou a vida de Jean-Jacques tem talvez sua causa no fato de ele ter pressentido qual o parteiro que traria ao mundo suas idéias. heine (1834)
+> — loc. 1677
+<!-- kh loc=1677 added=2026-12-06 -->
+
+> Há mais de cem anos, o poeta alemão Heine alertou os franceses para não subestimarem a força das idéias: os conceitos filosóficos nutridos na quietude do gabinete de um professor poderiam destruir uma civilização. Ele falou da Crítica da razão pura de Kant como a espada com que o deísmo alemão foi decapitado, e descreveu os trabalhos de Rousseau como a arma manchada de sangue que, nas mãos de Robespierre, havia destruído o Antigo Regime. […] Mas, se os professores podem verdadeiramente manejar um poder assim fatal, não será também o caso de que somente outros professores ou, ao menos, outros pensadores (e não governos ou comissões parlamentares) podem desarmá-los? Nossos filósofos parecem estranhamente inconscientes desses efeitos devastadores de suas atividades. isaiah berlin (1958)
+> — loc. 1682
+<!-- kh loc=1682 added=2026-12-06 -->
+
+> Não se pode encontrar em Hitler uma só palavra que já não houvesse sido enunciada por Nietzsche ou Bergson, Spengler ou Ortega y Gasset “num plano elevado”. Vista historicamente, a assim chamada oposição individual é irrelevante. Que importância pode ter um protesto morno e capenga vindo de Spengler contra o incêndio do mundo, quando seu próprio cigarro esteve envolvido na ignição? É absolutamente necessário, portanto, e uma tarefa central dos intelectuais progressistas desmascarar toda essa ideologia, mesmo em seus representantes “mais refinados”; mostrar como a ideologia fascista cresceu por meio de uma necessidade histórica com base nessas premissas; mostrar como de Nietzsche a Simmel, Spengler e Heidegger et alii. um caminho direto conduz a Hitler; que Bergson e Pareto, o pragmatista e o semanticista, Berdyaev e Ortega, todos de igual maneira criaram uma atmosfera intelectual da qual a fascistização da Weltanschauung pôde retirar uma rica nutrição. georg lukács (1955)
+> — loc. 1756
+<!-- kh loc=1756 added=2026-12-06 -->
+
+> Os escritos engendram uma certa disposição na alma: eles lentamente despertam os desejos e então subitamente acendem uma terrível chama da qual deveríamos, penso eu, nos manter afastados. Não dê acesso de entrada a um trabalho epicurista ou pirrônico — de fato, os deuses apropriadamente os destruíram, de modo que a maioria desses livros não se pode encontrar. imperador juliano (século iv d.c.)
+> — loc. 1787
+<!-- kh loc=1787 added=2026-12-06 -->
+
+> Mefistófeles contou a história da Criação para o dr. Fausto em seu gabinete dizendo: “Os louvores incessantes dos corais de anjos começaram a ficar tediosos. [...] Não seria mais divertido [perguntou-se o Criador] receber louvores sem merecê-los e ser venerado por seres que Ele torturava? Ele sorriu e decidiu dar início ao grande drama. Por eras incontáveis, a nebulosa incandescente girou sem rumo no espaço. Aos poucos, porém, começou a tomar forma: da massa central foram expelidos os planetas, os planetas resfriaram, mares fervilhantes e montanhas em chamas se agitaram, massas de nuvens negras despejaram torrentes de chuvas escaldantes que varreram a crosta mal solidificada. Surgiu então o primeiro germe de vida na profundeza do oceano e se desenvolveu velozmente sob o calor fecundo até formar as gigantescas árvores da floresta, as samambaias imensas que brotam dos alagadiços, os monstros marinhos que copulam, combatem e se entredevoram antes de perecer. E dos monstros, à medida que a trama se desenrola, nasce o Homem, com o poder de raciocinar, discernir entre o bem e o mal, e uma fome cruel de adorar. E o Homem viu que tudo passa nesse mundo insano e monstruoso, que tudo peleja para agarrar, a qualquer custo, breves instantes de vida antes do decreto inexorável da Morte. E o Homem disse: ‘Existe um propósito oculto, se ao menos pudéssemos detectá-lo, e o propósito é bom; pois devemos reverenciar algo e no mundo visível não há nada digno de reverência’. […] E, quando ele seguiu os instintos que Deus tinha lhe transmitido dos seus ancestrais predadores, chamou a isso de Pecado e pediu a Deus que o perdoasse. […] E ele agradeceu a Deus pela força que lhe permitiu abrir mão mesmo das alegrias que eram possíveis. E Deus sorriu; e, quando viu que o Homem havia se tornado perfeito na renúncia e na adoração, lançou aos céus outro sol, que colidiu com o Sol do homem; e tudo retornou à nebulosa. ‘Sim’, Ele murmurou, ‘foi um belo espetáculo; vou mandar que repitam.’” Tal é o mundo, em suma, mas ainda mais desprovido de propósito e mais vazio de sentido, que a ciência oferece à nossa crença. bertrand russell (1903)
+> — loc. 1838
+<!-- kh loc=1838 added=2026-12-06 -->
+
+> Conhece-te a ti mesmo. inscrição no templo de apolo em delfos
+> — loc. 1900
+<!-- kh loc=1900 added=2026-12-06 -->
+
+> sócrates: Em cada um de nós, mesmo naqueles que parecem mais respeitáveis, existem desejos, terríveis em seu indomável desgoverno, que se revelam por meio dos sonhos. platão (século iv a.c.)
+> — loc. 1908
+<!-- kh loc=1908 added=2026-12-06 -->
+
+> Estamos tão acostumados a nos esconder dos outros que terminamos nos escondendo de nós mesmos. la rochefoucauld (1665)
+> — loc. 1953
+<!-- kh loc=1953 added=2026-12-06 -->
+
+> É tão fácil nos enganarmos a nós mesmos sem percebê-lo como é difícil enganarmos os outros sem que eles percebam. la rochefoucauld (1665)
+> — loc. 1958
+<!-- kh loc=1958 added=2026-12-06 -->
+
+> Nada é tão difícil quanto não se enganar a si próprio. wittgenstein (1938)
+> — loc. 1980
+<!-- kh loc=1980 added=2026-12-06 -->
+
+> Se existisse um verbo que significasse “acreditar falsamente”, ele não teria uma primeira pessoa do presente do indicativo dotada de significado. wittgenstein (1953)
+> — loc. 1982
+<!-- kh loc=1982 added=2026-12-06 -->
+
+> A mentira mais freqüente é aquela que se conta para si mesmo; mentir para os outros é relativamente a exceção. nietzsche (1888)
+> — loc. 1984
+<!-- kh loc=1984 added=2026-12-06 -->
+
+> Existe um modo de descobrir se um homem é honesto: pergunte a ele. Se ele disser que sim, sabemos que é desonesto. mark twain (sem data)
+> — loc. 1989
+<!-- kh loc=1989 added=2026-12-06 -->
+
+> A maioria dos homens são maus juízes quando seus próprios interesses estão envolvidos. aristóteles (século iv a.c.)
+> — loc. 1991
+<!-- kh loc=1991 added=2026-12-06 -->
+
+> Nem ao homem mais imparcial do mundo é permitido que se torne juiz em seu próprio caso. pascal (1662)
+> — loc. 1993
+<!-- kh loc=1993 added=2026-12-06 -->
+
+> Eles falam mal de mim? Ah, se me conhecessem como eu me conheço! epiteto (século ii d.c.)
+> — loc. 2052
+<!-- kh loc=2052 added=2026-12-06 -->
+
+> Se a todos nós fosse concedido o poder, como num passe de mágica, de ler a mente uns dos outros, suponho que o primeiro efeito seria que quase todas as amizades se desfariam. O segundo efeito, entretanto, poderia ser excelente, pois um mundo sem amigos seria sentido como intolerável, e nós teríamos de aprender a gostar uns dos outros sem a necessidade de um véu de ilusão para esconder de nós mesmos que não nos consideramos uns aos outros pessoas absolutamente perfeitas. Sabemos que nossos amigos têm suas falhas, e que apesar disso são pessoas de um modo geral aprazíveis das quais gostamos. Consideramos intolerável, no entanto, que tenham a mesma atitude conosco. Esperamos que pensem que, ao contrário do resto da humanidade, nós não temos falhas. Quando somos compelidos a reconhecer que temos falhas, tomamos esse fato óbvio com demasiada seriedade. bertrand russell (1930)
+> — loc. 2093
+<!-- kh loc=2093 added=2026-12-06 -->
+
+> Somente o homem que alcança a velhice adquire uma imagem mental completa e consistente da vida. Pois ele a vê por inteiro e no seu curso natural; especificamente, ele a vê não apenas do ponto de vista da entrada, como os demais, mas também da saída. Desse modo, ele percebe especialmente e de forma plena sua consumada vaidade, ao passo que os outros permanecem ainda presos à idéia errônea de que tudo pode ainda se endireitar no final. […] A característica fundamental da velhice é a desilusão. As ilusões que conferiam à vida o seu charme e nos instigavam a agir se dissiparam. […] Apenas quando se tem setenta anos de idade é que se pode compreender plenamente o primeiro verso do Eclesiastes [“Vaidade das vaidades, tudo é vaidade”]. schopenhauer (1851)
+> — loc. 2133
+<!-- kh loc=2133 added=2026-12-06 -->
+
+> As pessoas sempre imaginam que precisamos ficar velhos para virar sábios, mas, na verdade, à medida que os anos avançam, é difícil nos mantermos tão sábios como éramos. De fato, o homem se torna um ser distinto em diferentes etapas da vida. Mas ele não pode dizer que se tornou melhor, e, em alguns aspectos, é igualmente provável que ele esteja certo aos vinte ou aos sessenta. Vemos o mundo de um modo a partir da planície, de outro a partir do topo de uma escarpa, e de outro ainda das geleiras de uma cordilheira. De alguns desses pontos podemos ver uma porção maior do mundo que de outros, mas isso é tudo. Não se pode dizer que vemos de modo mais verdadeiro de um desses pontos que dos restantes. goethe (1831)
+> — loc. 2144
+<!-- kh loc=2144 added=2026-12-06 -->
+
+> Os jovens amam o que é interessante e peculiar, não importa até onde seja verdadeiro ou falso. Espíritos mais maduros amam na verdade aquilo que nela é interessante e peculiar. Por fim, cabeças totalmente amadurecidas amam a verdade também onde ela parece ingênua e simples e é enfadonha para o homem comum, porque notaram que a verdade costuma dizer com ar de simplicidade o que tem de mais alto em espírito. nietzsche (1878)
+> — loc. 2150
+<!-- kh loc=2150 added=2026-12-06 -->
+
+> Cedo ou tarde, a todo homem chega a grande renúncia. Para o jovem não existe nada inalcançável. Que algo bom e desejado com toda a força de uma vontade apaixonada seja impossível, não lhe parece crível. Mas, ou por meio da morte ou da doença, da pobreza ou da voz do dever, cada um de nós é forçado a aprender que o mundo não foi feito para nós e que, não importa quão belas as coisas que almejamos, o destino pode, não obstante, proibi-las. É parte da coragem, quando a adversidade vem, suportá-la sem lamentar a derrocada de nossas esperanças, afastando nossos pensamentos de vãos arrependimentos. Esse grau de submissão […] não é somente justo e correto: ele é o portal da sabedoria. bertrand russell (1903)
+> — loc. 2195
+<!-- kh loc=2195 added=2026-12-06 -->
+
+> Temos todos duas vidas: a verdadeira, que é a que sonhamos na infância, e a que continuamos sonhando, adultos num substrato de névoa; a falsa, que é a que vivemos em convivência com outros, que é a prática, a útil, aquela em que acabam por nos meter num caixão. álvaro de campos/fernando pessoa (1933)
+> — loc. 2202
+<!-- kh loc=2202 added=2026-12-06 -->
