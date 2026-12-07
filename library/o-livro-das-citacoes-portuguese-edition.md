@@ -3,7 +3,7 @@ title: O livro das citações (Portuguese Edition)
 author: Eduardo Giannetti
 asin: B00CZMRKDQ
 highlights: 126
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 # O livro das citações (Portuguese Edition)
 *Eduardo Giannetti*
