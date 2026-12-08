@@ -3,7 +3,7 @@ title: "O despertar de tudo: Uma nova história da humanidade (Portuguese Editio
 author: David Graeber, David Wengrow, Claudio Marcondes, and Denise Bottmann
 asin: B0B4362GDM
 highlights: 74
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # O despertar de tudo: Uma nova história da humanidade (Portuguese Edition)
 *David Graeber, David Wengrow, Claudio Marcondes, and Denise Bottmann*

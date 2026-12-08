@@ -3,7 +3,7 @@ title: "The Urban Sketcher: Techniques for Seeing and Drawing on Location"
 author: Marc Taro Holmes
 asin: B011P6P9DU
 highlights: 1
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 # The Urban Sketcher: Techniques for Seeing and Drawing on Location
 *Marc Taro Holmes*
