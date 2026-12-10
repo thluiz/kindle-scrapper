@@ -2,8 +2,8 @@
 title: O livro das citações (Portuguese Edition)
 author: Eduardo Giannetti
 asin: B00CZMRKDQ
-highlights: 126
-updated: 2026-12-09
+highlights: 131
+updated: 2026-12-10
 ---
 # O livro das citações (Portuguese Edition)
 *Eduardo Giannetti*
@@ -511,3 +511,23 @@ updated: 2026-12-09
 > Temos todos duas vidas: a verdadeira, que é a que sonhamos na infância, e a que continuamos sonhando, adultos num substrato de névoa; a falsa, que é a que vivemos em convivência com outros, que é a prática, a útil, aquela em que acabam por nos meter num caixão. álvaro de campos/fernando pessoa (1933)
 > — loc. 2202
 <!-- kh loc=2202 added=2026-12-06 -->
+
+> catão: Se um poder divino me conferisse o privilégio de retroceder, caso eu desejasse, da minha idade atual à infância, e de começar de novo a partir do berço, eu me recusaria terminantemente a fazê-lo; pois, como me encontro já bem próximo do final da jornada, eu ficaria extremamente contrariado de ser chamado de volta e forçado a começar outra vez. cícero (século ii a.c.)
+> — loc. 2239
+<!-- kh loc=2239 added=2026-12-10 -->
+
+> A velhice é uma tirana que proíbe todos os prazeres da juventude sob pena de morte. la rochefoucauld (1665)
+> — loc. 2260
+<!-- kh loc=2260 added=2026-12-10 -->
+
+> O tempo é gasto a um preço altíssimo. teofrasto (século iii a.c.)
+> — loc. 2268
+<!-- kh loc=2268 added=2026-12-10 -->
+
+> O desperdício de tempo é, assim, o primeiro e o principal de todos os pecados. A duração da vida é infinitamente curta e preciosa para se estar seguro da própria salvação. A perda de tempo por meio da sociabilidade, da conversa ociosa, do luxo, e até mesmo do sono além do necessário para a saúde, seis a oito horas no máximo, é merecedora da mais absoluta condenação moral. [A ética puritana] ainda não sustenta, como fará Franklin, que “tempo é dinheiro”, mas a proposição é tomada como verdadeira num sentido espiritual. Ela é infinitamente valiosa porque cada hora perdida é perdida para o trabalho pela glorificação de Deus. weber (1905)
+> — loc. 2275
+<!-- kh loc=2275 added=2026-12-10 -->
+
+> Todas as maneiras de abreviar o tempo não o poupam. madame de staël (1814)
+> — loc. 2300
+<!-- kh loc=2300 added=2026-12-10 -->

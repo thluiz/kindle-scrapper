@@ -3,7 +3,7 @@ title: "O mapa fantasma: Uma epidemia letal e a epopeia científica que transfor
 author: Steven Johnson and Sérgio Lopes
 asin: B008PD70XO
 highlights: 1
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # O mapa fantasma: Uma epidemia letal e a epopeia científica que transformou nossas cidades (Portuguese Edition)
 *Steven Johnson and Sérgio Lopes*

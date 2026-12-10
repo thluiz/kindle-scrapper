@@ -3,7 +3,7 @@ title: A mais recôndita memória dos homens (Portuguese Edition)
 author: Mohamed Mbougar Sarr and Diogo Cardoso
 asin: B0C4M1FLDR
 highlights: 1
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # A mais recôndita memória dos homens (Portuguese Edition)
 *Mohamed Mbougar Sarr and Diogo Cardoso*
