@@ -3,7 +3,7 @@ title: "Ministério do tempo livre: Um manifesto (Portuguese Edition)"
 author: Miguel Lago
 asin: B0HQPGWMNV
 highlights: 10
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Ministério do tempo livre: Um manifesto (Portuguese Edition)
 *Miguel Lago*
