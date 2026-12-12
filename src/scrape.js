@@ -139,6 +139,9 @@ export async function scrapeAll(storageStatePath, { headful = false, debug = fal
     // Cópia da sessão no formato antigo (backup / migração de perfil).
     await context.storageState({ path: storageStatePath });
 
+    // A coluna de livros carrega por scroll infinito: sem rolar, só os ~34 primeiros aparecem.
+    await loadAllBooks(page, libSel);
+
     const books = await page.$$eval(libSel, (els) =>
       els.map((el) => {
         // O id do elemento da biblioteca É o ASIN.
@@ -196,6 +199,23 @@ async function scrapeBook(page, asin) {
     }
     return out;
   });
+}
+
+// A biblioteca (coluna esquerda) também carrega por scroll; rola até a contagem estabilizar.
+async function loadAllBooks(page, sel) {
+  let prev = -1;
+  for (let i = 0; i < 50; i++) {
+    const n = await page.locator(sel).count();
+    if (n === prev) break;
+    prev = n;
+    await page.evaluate((s) => {
+      const els = document.querySelectorAll(s);
+      els[els.length - 1]?.scrollIntoView();
+      const lib = document.querySelector('#kp-notebook-library');
+      if (lib) lib.scrollTop = lib.scrollHeight;
+    }, sel);
+    await page.waitForTimeout(2000);
+  }
 }
 
 // O Notebook carrega os destaques por scroll infinito; rola até estabilizar.
