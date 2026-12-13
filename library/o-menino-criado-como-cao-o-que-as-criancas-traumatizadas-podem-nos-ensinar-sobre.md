@@ -3,7 +3,7 @@ title: "O Menino Criado Como Cão: O que as crianças traumatizadas podem nos en
 author: Bruce D. Perry, Maia Szalavitz, and Vera Caputo
 asin: B0889JK882
 highlights: 1
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # O Menino Criado Como Cão: O que as crianças traumatizadas podem nos ensinar sobre perda, amor e cura (Portuguese Edition)
 *Bruce D. Perry, Maia Szalavitz, and Vera Caputo*

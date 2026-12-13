@@ -3,7 +3,7 @@ title: Quando os pássaros pousam e outros contos psicopáticos (O Ceifador de A
 author: Juliete Vasconcelos
 asin: B0854RFTPL
 highlights: 1
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 # Quando os pássaros pousam e outros contos psicopáticos (O Ceifador de Anjos) (Portuguese Edition)
 *Juliete Vasconcelos*
