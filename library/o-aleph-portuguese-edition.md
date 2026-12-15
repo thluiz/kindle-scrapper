@@ -3,7 +3,7 @@ title: O aleph (Portuguese Edition)
 author: Jorge Luis Borges and Davi Arrigucci Jr.
 asin: B01KOZ2AF8
 highlights: 2
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # O aleph (Portuguese Edition)
 *Jorge Luis Borges and Davi Arrigucci Jr.*

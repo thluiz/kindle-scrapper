@@ -3,7 +3,7 @@ title: How To Talk About Books You Haven't Read
 author: Pierre Bayard
 asin: B09GFLHRLY
 highlights: 19
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 # How To Talk About Books You Haven't Read
 *Pierre Bayard*

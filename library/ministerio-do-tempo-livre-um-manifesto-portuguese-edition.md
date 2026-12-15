@@ -2,8 +2,8 @@
 title: "Ministério do tempo livre: Um manifesto (Portuguese Edition)"
 author: Miguel Lago
 asin: B0HQPGWMNV
-highlights: 28
-updated: 2026-12-14
+highlights: 64
+updated: 2026-12-15
 ---
 # Ministério do tempo livre: Um manifesto (Portuguese Edition)
 *Miguel Lago*
@@ -119,3 +119,147 @@ updated: 2026-12-14
 > A sociedade flexibilizou o tempo do trabalhador sem flexibilizar, na mesma velocidade, o tempo das instituições das quais ele depende. O resultado é uma contradição de uma crueldade quase cômica: o Estado exige previsibilidade justamente de quem perdeu a capacidade de prever o próprio tempo. Para acessar um direito, o cidadão precisa encontrar uma brecha dentro de uma vida cuja principal característica é a ausência de brechas previsíveis.
 > — loc. 344
 <!-- kh loc=344 added=2026-12-14 -->
+
+> Uma consulta gratuita não é inteiramente gratuita se exige duas horas de deslocamento, duas outras de fila, três horas de sala de espera e a perda de um turno de trabalho.
+> — loc. 348
+<!-- kh loc=348 added=2026-12-15 -->
+
+> Uma vaga escolar não custa apenas aquilo que aparece no orçamento da secretaria de Educação se o horário de saída obriga um dos pais a interromper diariamente sua jornada.
+> — loc. 349
+<!-- kh loc=349 added=2026-12-15 -->
+
+> Um benefício social não tem custo zero para o destinatário se exige reunir documentos, preencher cadastros, deslocar-se entre repartições e voltar três vezes porque dois sistemas do próprio Estado não conseguem conversar entre si.
+> — loc. 350
+<!-- kh loc=350 added=2026-12-15 -->
+
+> Em 2026, o Ministério da Gestão estimou que apenas a limitada integração automática de dados entre órgãos públicos feita até então já havia produzido 15 bilhões de reais em economia para o governo e para a população, e o cálculo inclui explicitamente o valor do tempo que os cidadãos deixaram de gastar procurando documentos, digitando informações, apresentando comprovantes e comparecendo a órgãos públicos. Para isso, o Ministério fez uma simulação com cerca de 250 pessoas. Os resultados são interessantes: localizar em casa cada documento solicitado por um serviço consome, em média, um minuto e 39 segundos; procurar uma informação ou documento na internet, dois minutos e 48 segundos; fazer o upload de cada documento, mais um minuto e 54 segundos.[4] E quando a exigência obriga o cidadão a buscar presencialmente um documento em outro órgão, o governo atribui à tarefa noventa minutos. Noventa minutos para buscar uma informação que muitas vezes já existe dentro do próprio Estado que agora pede que ela seja fornecida.
+> — loc. 355
+<!-- kh loc=355 added=2026-12-15 -->
+
+> transforma um problema de gestão num problema de justiça. Trabalhadores com carteira assinada podem perder uma manhã sem prejuízo direto de renda, porque recebem um atestado que os protege do desconto salarial. O trabalhador pejotizado ou precarizado não tem essa proteção: se perde a manhã, perde a renda.
+> — loc. 375
+<!-- kh loc=375 added=2026-12-15 -->
+
+> nossos hospitais públicos continuam organizados prioritariamente em torno da agenda dos médicos, e não da agenda dos pacientes, de modo que o atraso do profissional que faz o entregador perder o turno inteiro não é sequer monitorado.
+> — loc. 377
+<!-- kh loc=377 added=2026-12-15 -->
+
+> o Estado brasileiro sabe medir fila com precisão notável quando quer medir. Nos aeroportos concedidos à iniciativa privada,[5] por exemplo, as operadoras são obrigadas por contrato a cronometrar cada etapa do fluxo de passageiros e a publicar trimestralmente seu desempenho.
+> — loc. 380
+<!-- kh loc=380 added=2026-12-15 -->
+
+> A Polícia Federal promete entregar um passaporte em seis dias úteis,[8] enquanto o Benefício de Prestação Continuada, destinado a quem tem até um quarto de salário mínimo per capita, tem prazo legal de noventa dias fixado pelo Supremo,
+> — loc. 388
+<!-- kh loc=388 added=2026-12-15 -->
+
+> Uma pesquisa do Banco Interamericano de Desenvolvimento realizada no Brasil em março e abril de 2024, com 2 mil entrevistados presencialmente, calculou que resolver um serviço público no balcão custa ao cidadão 4,4 horas em média, resultado de duas visitas, 31 minutos de deslocamento e setenta minutos de permanência em cada uma, contra 42 minutos pela via digital.[10] Só que a via digital não está disponível para todos: o TIC Domicílios de 2024 mostra que 82% da classe B usou algum serviço público online no ano anterior, contra 43% da classe D.[11]
+> — loc. 392
+<!-- kh loc=392 added=2026-12-15 -->
+
+> quantas horas cada grupo entrega ao Estado para receber o mesmo direito?
+> — loc. 403
+<!-- kh loc=403 added=2026-12-15 -->
+
+> Tempo não é apenas aquilo que sobra depois do trabalho. É o que permite cuidar, descansar, conviver, participar da vida coletiva e construir comunidade.
+> — loc. 407
+<!-- kh loc=407 added=2026-12-15 -->
+
+> A ideia de que tempo tem valor é tão antiga quanto o próprio capitalismo. Na sociedade feudal, o problema das classes dominantes era localizar os indivíduos e fixá-los à terra sobre a qual se exercia a soberania e da qual se extraía a renda. No capitalismo, as elites passaram a ter um objetivo diferente: prender os trabalhadores à continuidade do processo produtivo. Segundo Michel Foucault, essa transformação corresponde a uma mudança fundamental nas formas de sujeição. O desafio deixou de ser…
+> — loc. 409
+<!-- kh loc=409 added=2026-12-15 -->
+
+> O historiador americano Lewis Mumford — que se interessava especialmente pela história da tecnologia — parece concordar. Ele argumenta que “o relógio, e não a máquina a vapor, é a máquina-chave da era industrial moderna”.[2] O relógio permitiu transformar o tempo em unidades abstratas, mensuráveis e intercambiáveis, tornando possível sincronizar o trabalho, organizar jornadas e…
+> — loc. 416
+<!-- kh loc=416 added=2026-12-15 -->
+
+> A moralização da classe trabalhadora também foi um dos instrumentos dessa transformação, e é impressionante o quanto de nossa gramática moral cotidiana vem de lá. Passou-se a valorizar a pontualidade, a assiduidade, a sobriedade, a previdência e a capacidade de poupar como virtudes, enquanto as faltas, as festas, as bebedeiras, as…
+> — loc. 420
+<!-- kh loc=420 added=2026-12-15 -->
+
+> Na Inglaterra, quakers, metodistas e sociedades para a reforma dos costumes organizavam formas de vigilância destinadas a combater as tavernas, o jogo, a embriaguez e tudo aquilo que pudesse afastar os…
+> — loc. 424
+<!-- kh loc=424 added=2026-12-15 -->
+
+> Dentro das oficinas, cabia aos capatazes ensinar — quando necessário, a pancadas — as virtudes da…
+> — loc. 427
+<!-- kh loc=427 added=2026-12-15 -->
+
+> O caso de Henry Ford é emblemático: a partir de 1914, para receber integralmente o célebre salário de cinco dólares por dia, os operários precisavam aceitar que inspetores do Departamento Sociológico da empresa examinassem suas casas e seus hábitos, o que incluía não beber, manter o lar limpo, poupar e conduzir de maneira adequada a vida familiar. O salário mais generoso da indústria americana vinha, portanto, com uma visita domiciliar. Mais tarde, sob a direção de Harry Bennett, o chamado Departamento de Serviço converteu-se numa polícia privada formada por…
+> — loc. 429
+<!-- kh loc=429 added=2026-12-15 -->
+
+> Essa disciplina encontra em Marx sua formulação econômica. No pensamento de Marx, o tempo é o modo pelo qual o trabalho se torna mensurável e assume a forma de valor. Mercadorias qualitativamente diferentes podem ser comparadas porque os trabalhos concretos que as produziram são abstraídos de suas particularidades e reduzidos a quantidades de trabalho humano em geral, e essa redução pressupõe uma medida temporal igualmente homogênea…
+> — loc. 436
+<!-- kh loc=436 added=2026-12-15 -->
+
+> A relação entre tempo e valor pode então ser enunciada assim: quanto maior a quantidade de trabalho abstrato socialmente requerido para produzir…
+> — loc. 440
+<!-- kh loc=440 added=2026-12-15 -->
+
+> Isso não significa, e a confusão é frequente, que o valor seja determinado pelo número de horas efetivamente gastas por cada produtor. Marx fala em tempo de trabalho socialmente necessário, isto é, o tempo médio requerido para produzir uma mercadoria nas condições sociais predominantes de tecnologia, habilidade e intensidade. Um trabalhador mais lento não produz uma mercadoria mais valiosa por demorar mais. Inversamente, a empresa que introduz uma máquina mais produtiva consegue fabricar abaixo do tempo social médio e obter temporariamente uma mais-valia extraordinária; quando a inovação se generaliza, o próprio tempo socialmente necessário diminui e, com ele, o valor da mercadoria. O tempo abstrato funciona, portanto, como norma social coercitiva, dentro da qual a concorrência obriga os produtores a ajustar continuamente seu trabalho ao padrão médio de produtividade. Marx chega a dizer que esse tempo se impõe aos produtores com a força de uma lei reguladora da sociedade mercantil.[7]
+> — loc. 442
+<!-- kh loc=442 added=2026-12-15 -->
+
+> Marx também nos lembra que a exploração capitalista do tempo nunca se reduziu ao simples prolongamento da jornada. Ela compreende o controle da duração, a intensificação de cada hora, a imposição do ritmo das máquinas, a vigilância do processo produtivo e a pressão do tempo médio socialmente necessário.[8] E a intensificação tem um efeito que costuma escapar às contas: parte do tempo exterior ao emprego passa a ser consumida na recuperação da energia física e psíquica despendida no trabalho, o que transforma o descanso em condição para a reprodução da força de trabalho, e não em tempo verdadeiramente próprio.[9]
+> — loc. 449
+<!-- kh loc=449 added=2026-12-15 -->
+
+> Dormir para poder trabalhar não é exatamente dormir.
+> — loc. 455
+<!-- kh loc=455 added=2026-12-15 -->
+
+> Benjamin Franklin dizia que tempo é dinheiro, e a frase virou uma espécie de bordão do espírito capitalista: não se deve desperdiçar tempo porque cada hora perdida representa uma oportunidade de produzir, trabalhar ou ganhar. O tempo adquire valor na medida em que pode ser convertido em dinheiro. Mas quando dizemos que tempo é dinheiro, continuamos tomando o dinheiro como medida final das coisas, e o tempo vale porque pode produzir dinheiro.
+> — loc. 458
+<!-- kh loc=458 added=2026-12-15 -->
+
+> mais preciso dizer que dinheiro é tempo: o dinheiro deixa de ser ponto de chegada e passa a ser uma forma intermediária de representar, acumular e comandar tempo.
+> — loc. 462
+<!-- kh loc=462 added=2026-12-15 -->
+
+> O dinheiro realiza operações que o tempo não permite: pode ser acumulado, investido, multiplicado, herdado e transferido, e atravessa gerações com uma facilidade que nenhuma outra coisa humana consegue. O tempo, não. Ninguém guarda as horas não utilizadas de uma terça-feira para gastá-las vinte anos depois. Nenhum pai deixa dez anos de vida em herança para um filho. Não existe conta bancária onde depositar as tardes que economizamos. O tempo passa independente da nossa vontade e, uma vez passado, desaparece.
+> — loc. 464
+<!-- kh loc=464 added=2026-12-15 -->
+
+> O que se distribui de forma desproporcional não é o tempo, mas a possibilidade de decidir sobre o seu uso. Podemos pensar a desigualdade temporal, então, como uma desigualdade na apropriação da própria vida.
+> — loc. 471
+<!-- kh loc=471 added=2026-12-15 -->
+
+> Essa diferença faz do tempo um objeto distributivo singular. Ao contrário do dinheiro, ele não sofre inflação, não perde poder de compra, não pode ser estocado nem acumulado indefinidamente. Não pode ser herdado, transferido entre gerações ou protegido em paraísos fiscais, o que talvez explique por que desperta tão pouco interesse entre os especialistas em planejamento patrimonial. Uma hora continua sendo exatamente uma hora, independente do ciclo econômico, da taxa de juros ou da cotação do dólar. E, sobretudo, uma hora perdida desaparece para sempre.
+> — loc. 479
+<!-- kh loc=479 added=2026-12-15 -->
+
+> se dinheiro é tempo, talvez seja o tempo, e não o dinheiro, que deva ocupar o lugar de riqueza fundamental.
+> — loc. 487
+<!-- kh loc=487 added=2026-12-15 -->
+
+> uma sociedade mais rica não é apenas aquela que produz e distribui mais renda, e sim aquela capaz de devolver aos seus membros uma parcela maior da única riqueza que, uma vez perdida, não volta: o tempo de suas próprias vidas.
+> — loc. 488
+<!-- kh loc=488 added=2026-12-15 -->
+
+> Tempo junto vale mais do que tempo sozinho
+> — loc. 490
+<!-- kh loc=490 added=2026-12-15 -->
+
+> Uma hora livre pode valer muito pouco se todas as pessoas com quem gostaríamos de compartilhá-la estiverem trabalhando, estudando ou dormindo. O valor do tempo depende, em alguma medida, da possibilidade de fazê-lo coincidir com o tempo dos outros.
+> — loc. 492
+<!-- kh loc=492 added=2026-12-15 -->
+
+> A televisão oferecia poucas opções, ditadas por intermediários com agendas e interesses próprios nem sempre alinhados ao bem-estar de todos. Não há razão para sentir saudade disso. O problema é que a abundância resolveu a escassez de escolha produzindo outra escassez: a de experiências comuns.
+> — loc. 501
+<!-- kh loc=501 added=2026-12-15 -->
+
+> Há aqui uma transformação que o filósofo Walter Benjamin começou a perceber muito antes de existirem plataformas digitais. Em seus trabalhos sobre a experiência, Benjamin procurava compreender como a modernidade capitalista podia produzir uma quantidade extraordinária de acontecimentos, estímulos e informações e, ao mesmo tempo, deixar os indivíduos progressivamente pobres em experiência. A industrialização fragmentava o trabalho em gestos repetitivos; a cidade submetia seus habitantes a uma sucessão de impressões breves; a informação adquiria valor precisamente por ser nova e perdia esse valor quase no instante seguinte. Muitas coisas aconteciam, mas poucas permaneciam tempo suficiente para se depositar na memória e adquirir sentido.
+> — loc. 504
+<!-- kh loc=504 added=2026-12-15 -->
+
+> nesse contexto que o filósofo distingue a experiência capaz de se acumular, ser narrada e transmitida — a Erfahrung — do vivido imediato, fragmentário e descontínuo — a Erlebnis.[10] A experiência nunca é inteiramente individual. Ela depende de uma memória comum, de histórias que possam ser contadas, de acontecimentos que possam ser elaborados e transmitidos. Essa experiência coletiva depende justamente de um trabalho e de um tempo partilhados, inscritos num mesmo universo de práticas e linguagem. Ela precisa, portanto, não apenas de tempo, mas de alguma forma de tempo em comum.
+> — loc. 509
+<!-- kh loc=509 added=2026-12-15 -->
+
+> Duas pessoas podem passar a noite inteira no mesmo sofá olhando para duas telas e, ao final, terem vivido temporalmente em mundos completamente diferentes.
+> — loc. 517
+<!-- kh loc=517 added=2026-12-15 -->
+
+> parte considerável daquilo que chamamos de cultura nasce precisamente da experiência contrária. O Brasil que reconhecemos como brasileiro foi construído em torno de uma quantidade extraordinária de dispositivos de sincronização. A procissão, o carnaval, a festa junina, o jogo de futebol, a feijoada, o churrasco, o desfile, o culto, a praia no fim de semana: são experiências diferentes, mas todas dependem de uma mesma condição elementar, que é disponibilidade conjunta de tempo.
+> — loc. 518
+<!-- kh loc=518 added=2026-12-15 -->
