@@ -3,7 +3,7 @@ title: "Logoterapia e suicídio: A busca de sentido como prevenção ao vazio ex
 author: Lorena Bandeira Melo de Sá e Urssula Alexsandra Jacob de Lima
 asin: B08H8W9C9L
 highlights: 8
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # Logoterapia e suicídio: A busca de sentido como prevenção ao vazio existencial (Portuguese Edition)
 *Lorena Bandeira Melo de Sá e Urssula Alexsandra Jacob de Lima*

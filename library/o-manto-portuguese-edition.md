@@ -3,7 +3,7 @@ title: O manto (Portuguese Edition)
 author: André Vianco
 asin: B0128RWGAE
 highlights: 1
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 # O manto (Portuguese Edition)
 *André Vianco*
