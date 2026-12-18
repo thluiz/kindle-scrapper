@@ -3,7 +3,7 @@ title: Escrever poesia e outras formas de cometer suicídio (Portuguese Edition)
 author: Linda Amanda
 asin: B095MCRHL5
 highlights: 12
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 # Escrever poesia e outras formas de cometer suicídio (Portuguese Edition)
 *Linda Amanda*
