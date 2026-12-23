@@ -3,7 +3,7 @@ title: "Vivendo eternamente para o nada : O inferno que ardia em meus olhos (Con
 author: Joyce Freitas
 asin: B076NGFSQK
 highlights: 5
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Vivendo eternamente para o nada : O inferno que ardia em meus olhos (Contos Livro 1) (Portuguese Edition)
 *Joyce Freitas*
