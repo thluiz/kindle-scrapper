@@ -3,7 +3,7 @@ title: "Sobre a morte e o morrer: O que os doentes terminais têm para ensinar a
 author: Elisabeth Kübler-Ross, Paulo Menezes, and Allan Kellehear
 asin: B0716J67YB
 highlights: 5
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Sobre a morte e o morrer: O que os doentes terminais têm para ensinar a médicos, enfermeiras, relogiosos e aos seus próprios parentes (Portuguese Edition)
 *Elisabeth Kübler-Ross, Paulo Menezes, and Allan Kellehear*
