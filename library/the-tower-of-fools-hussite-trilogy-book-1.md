@@ -3,7 +3,7 @@ title: The Tower of Fools (Hussite Trilogy Book 1)
 author: Andrzej Sapkowski and David French
 asin: B07ZZ7MDTY
 highlights: 13
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # The Tower of Fools (Hussite Trilogy Book 1)
 *Andrzej Sapkowski and David French*
