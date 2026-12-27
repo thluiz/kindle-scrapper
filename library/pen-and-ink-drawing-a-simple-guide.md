@@ -3,7 +3,7 @@ title: "Pen and Ink Drawing: A Simple Guide"
 author: Alphonso Dunn
 asin: B082S3433P
 highlights: 18
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Pen and Ink Drawing: A Simple Guide
 *Alphonso Dunn*
