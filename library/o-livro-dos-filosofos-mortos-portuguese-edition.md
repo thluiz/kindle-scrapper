@@ -2,8 +2,8 @@
 title: O Livro dos Filósofos Mortos (Portuguese Edition)
 author: Simon Critchley
 asin: B08MWZJ5TJ
-highlights: 93
-updated: 2026-12-27
+highlights: 94
+updated: 2026-12-28
 ---
 # O Livro dos Filósofos Mortos (Portuguese Edition)
 *Simon Critchley*
@@ -379,3 +379,7 @@ updated: 2026-12-27
 > Feuerbach escreveria mil anos mais tarde: «Ateísmo é Panteísmo ao contrário.»
 > — loc. 1662
 <!-- kh loc=1662 added=2026-11-02 -->
+
+> Pois o que é conceber Deus? O que significa para a conceção de Deus que exista no intelecto, onde quer que este se localize? Exista Deus ou não, negarei simplesmente que possamos conceber um tal ser da mesma forma que não penso que possamos conceber a morte, que a morte não pode ser localizada no intelecto. Num sentido mais profundo, não posso conceber a morte nem Deus. Ambos excedem o intelecto.
+> — loc. 1722
+<!-- kh loc=1722 added=2026-12-28 -->

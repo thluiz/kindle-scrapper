@@ -3,7 +3,7 @@ title: Bem atrás de você (Portuguese Edition)
 author: Lisa Gardner and Eric Novello
 asin: B079M764TM
 highlights: 1
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 # Bem atrás de você (Portuguese Edition)
 *Lisa Gardner and Eric Novello*

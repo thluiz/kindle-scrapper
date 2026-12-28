@@ -2,8 +2,8 @@
 title: "Ministério do tempo livre: Um manifesto (Portuguese Edition)"
 author: Miguel Lago
 asin: B0HQPGWMNV
-highlights: 64
-updated: 2026-12-27
+highlights: 91
+updated: 2026-12-28
 ---
 # Ministério do tempo livre: Um manifesto (Portuguese Edition)
 *Miguel Lago*
@@ -263,3 +263,111 @@ updated: 2026-12-27
 > parte considerável daquilo que chamamos de cultura nasce precisamente da experiência contrária. O Brasil que reconhecemos como brasileiro foi construído em torno de uma quantidade extraordinária de dispositivos de sincronização. A procissão, o carnaval, a festa junina, o jogo de futebol, a feijoada, o churrasco, o desfile, o culto, a praia no fim de semana: são experiências diferentes, mas todas dependem de uma mesma condição elementar, que é disponibilidade conjunta de tempo.
 > — loc. 518
 <!-- kh loc=518 added=2026-12-15 -->
+
+> o tempo compartilhado possui um valor que não pode ser reduzido à soma do tempo livre individual de cada pessoa. Dez indivíduos com duas horas livres em momentos diferentes possuem vinte horas de tempo livre; dez indivíduos livres durante as mesmas duas horas possuem alguma coisa a mais. Podem organizar uma partida de futebol, uma reunião, uma festa, uma associação, uma manifestação, uma conversa. A simultaneidade produz possibilidades sociais que a quantidade de tempo, sozinha, não produz.
+> — loc. 523
+<!-- kh loc=523 added=2026-12-28 -->
+
+> deontologia
+> — loc. 574
+<!-- kh loc=574 added=2026-12-28 -->
+
+> Pierre Clastres e a antropologia que veio depois dele mostram que sociedades sem Estado dedicavam à subsistência uma fração do tempo que nós dedicamos ao trabalho, e que a escassez permanente de tempo é uma invenção histórica, não uma condição da espécie humana.
+> — loc. 629
+<!-- kh loc=629 added=2026-12-28 -->
+
+> Quem defende a jornada atual como se fosse lei da natureza está defendendo, na verdade, um arranjo com pouco mais de dois séculos de idade.
+> — loc. 633
+<!-- kh loc=633 added=2026-12-28 -->
+
+> A própria inteligência artificial, por sua vez, cria valor a partir do garimpo ilegal de milênios de conhecimentos acumulados pela humanidade,
+> — loc. 640
+<!-- kh loc=640 added=2026-12-28 -->
+
+> não basta reduzir o tempo trabalhado em uma semana, é importante garantir que o trabalho não se espalhará para as horas não trabalhadas.
+> — loc. 644
+<!-- kh loc=644 added=2026-12-28 -->
+
+> O dinheiro pode comprar conforto; o que não deveria comprar é precedência. A fila é, afinal, uma das poucas instituições distributivas radicalmente igualitárias que restaram: dentro dela, uma hora do rico vale exatamente o mesmo que uma hora do pobre. O fast track rompe esse princípio ao transformar a precedência em mercadoria, e quem paga não está comprando apenas um serviço melhor, está comprando o direito de passar na frente e, portanto, de aumentar o tempo de espera de todos os demais.
+> — loc. 670
+<!-- kh loc=670 added=2026-12-28 -->
+
+> regular a própria engenharia da compulsão. Rolagem infinita, reprodução automática, notificações permanentes, streaks e outros mecanismos não são características inevitáveis da tecnologia, mas escolhas de design destinadas a reduzir os momentos em que o usuário pode decidir parar.
+> — loc. 715
+<!-- kh loc=715 added=2026-12-28 -->
+
+> Não se trata de proibir ninguém de passar horas em uma rede social, mas de inverter a lógica: a plataforma precisa conquistar nosso tempo, e não o receber de imediato.
+> — loc. 724
+<!-- kh loc=724 added=2026-12-28 -->
+
+> criar espaços e períodos protegidos da economia da atenção. A escola é o caso mais evidente, mas bibliotecas, equipamentos esportivos, atividades culturais e outros espaços de convivência poderiam reservar ambientes ou momentos sem uso do celular. O objetivo seria reconstruir lugares nos quais a expectativa social seja estar disponível para quem está presente: assim como criamos espaços livres do cigarro para proteger determinados bens coletivos, podemos criar espaços protegidos de tecnologias pensadas para disputar permanentemente nossa atenção.
+> — loc. 725
+<!-- kh loc=725 added=2026-12-28 -->
+
+> O Estado mede obsessivamente seus próprios custos e quase nunca o custo temporal que impõe ao cidadão.
+> — loc. 817
+<!-- kh loc=817 added=2026-12-28 -->
+
+> produzir tempo livre compartilhado
+> — loc. 870
+<!-- kh loc=870 added=2026-12-28 -->
+
+> No Deuteronômio, o sábado aparece como um limite à apropriação do tempo do outro — “para que teu servo e tua serva descansem como tu” (Dt 5,12-15).
+> — loc. 881
+<!-- kh loc=881 added=2026-12-28 -->
+
+> Jesus radicaliza o princípio ao afirmar que “o sábado foi feito para o homem, e não o homem para o sábado” (Mc 2,27):
+> — loc. 882
+<!-- kh loc=882 added=2026-12-28 -->
+
+> Cada pequena conveniência conquistada pelo consumidor pode significar um novo pedaço do tempo de alguém colocado à disposição do mercado. A conveniência individual produz, assim, dessincronização coletiva.
+> — loc. 889
+<!-- kh loc=889 added=2026-12-28 -->
+
+> coletivos de empresas e garante a cônjuges ou parceiros que trabalham
+> — loc. 908
+<!-- kh loc=908 added=2026-12-28 -->
+
+> Agosto tornou-se, na França, na Itália e em boa parte do sul europeu, um período de desaceleração coletiva. Isso decorre menos de uma regra específica do que de instituições trabalhistas, convenções e hábitos acumulados. Mas revela algo importante: as férias têm mais valor social quando a sociedade também desacelera.
+> — loc. 908
+<!-- kh loc=908 added=2026-12-28 -->
+
+> A regra geral deve ser a proibição do trabalho dominical no comércio e nas plataformas, incluindo aplicativos de entrega e outros serviços cuja operação possa ser interrompida sem prejuízo, preservadas exceções em caso de serviços essenciais.
+> — loc. 931
+<!-- kh loc=931 added=2026-12-28 -->
+
+> Hospitais precisam funcionar, é lógico. Meios de transporte, restaurantes, hotéis, equipamentos culturais, segurança e uma série de atividades ligadas ao próprio lazer coletivo também. Ninguém está propondo um país paralisado, até porque um domingo sem cinema aberto não é exatamente o projeto de sociedade que tenho em mente. A questão é inverter a presunção: em vez de considerar que qualquer atividade econômica pode funcionar sete dias por semana salvo quando proibida, o trabalho dominical precisaria ser justificado pela natureza da atividade.
+> — loc. 933
+<!-- kh loc=933 added=2026-12-28 -->
+
+> quem ele quer conviver. O domingo livre deveria ser também um domingo analógico. Se as redes sociais não constituem um serviço essencial, não há razão para que precisem funcionar sete dias por semana. Aos domingos, seu funcionamento seria suspenso. Durante 24 horas, Instagram, TikTok, X e outras plataformas deixariam de oferecer seus feeds, recomendações e mecanismos de interação, sem impedir o funcionamento de serviços de comunicação realmente necessários.
+> — loc. 939
+<!-- kh loc=939 added=2026-12-28 -->
+
+> Um dia por semana em que estar livre significaria também estar disponível para os outros.
+> — loc. 946
+<!-- kh loc=946 added=2026-12-28 -->
+
+> Para muitas profissões, deveria ser possível distribuir parte desse tempo de descanso ao longo da carreira. Em vez de pensar apenas em aposentadoria, poderíamos pensar em uma sucessão de licenças de vida: períodos mais longos, remunerados e socialmente protegidos, destinados a momentos nos quais o tempo possui um valor particularmente alto.
+> — loc. 966
+<!-- kh loc=966 added=2026-12-28 -->
+
+> O nascimento de um filho é talvez o exemplo mais evidente. Por que concentrar todo o tempo da aposentadoria depois dos sessenta anos e quase nenhum nos primeiros anos de vida dos filhos? Uma parcela desse direito poderia ser antecipada para a primeira infância. Pais e mães poderiam interromper o trabalho por períodos substancialmente mais longos, permitindo que crianças muito pequenas fossem cuidadas por suas próprias famílias e que os primeiros anos de parentalidade não precisassem ser conciliados com a mesma intensidade de trabalho que existia antes do nascimento. Em sociedades preocupadas com a queda da fecundidade, devolver tempo aos adultos durante os anos em que formam suas famílias pode ser tão importante quanto transferir dinheiro.
+> — loc. 971
+<!-- kh loc=971 added=2026-12-28 -->
+
+> O importante é abandonar a ideia de que a vida adulta deve ser dividida em dois grandes blocos — primeiro trabalhar, depois descansar — e reconhecer que nossas necessidades de tempo variam profundamente ao longo da existência.
+> — loc. 983
+<!-- kh loc=983 added=2026-12-28 -->
+
+> não podemos aceitar o grande paradoxo do nosso tempo: nunca a tecnologia permitiu produzir tanto com tão pouco trabalho humano. E nunca tantas pessoas precisaram entregar parcelas tão grandes de suas vidas ao trabalho para conseguir sobreviver.
+> — loc. 1018
+<!-- kh loc=1018 added=2026-12-28 -->
+
+> O campo democrático precisa assumir uma nova missão: proteger o tempo das pessoas.
+> — loc. 1021
+<!-- kh loc=1021 added=2026-12-28 -->
+
+> Essa é a nova fronteira da disputa democrática. O tempo precisa se tornar a grande moeda política do século XXI. Ao contrário da renda, o tempo não sofre inflação. Não pode ser estocado para o futuro. Não pode ser herdado.
+> — loc. 1036
+<!-- kh loc=1036 added=2026-12-28 -->
