@@ -3,7 +3,7 @@ title: "Systems Thinking Made Simple: New Hope for Solving Wicked Problems [seco
 author: Derek Cabrera and Laura Cabrera
 asin: B07G83X44R
 highlights: 16
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 # Systems Thinking Made Simple: New Hope for Solving Wicked Problems [second edition]
 *Derek Cabrera and Laura Cabrera*
