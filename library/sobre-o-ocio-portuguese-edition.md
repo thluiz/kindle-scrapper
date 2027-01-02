@@ -3,7 +3,7 @@ title: Sobre o Ócio (Portuguese Edition)
 author: Sêneca and Alexandre Pires Vieira
 asin: B089S51FWH
 highlights: 2
-updated: 2026-12-31
+updated: 2027-01-02
 ---
 # Sobre o Ócio (Portuguese Edition)
 *Sêneca and Alexandre Pires Vieira*
